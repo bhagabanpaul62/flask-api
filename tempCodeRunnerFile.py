@@ -1,0 +1,1 @@
+bels = ["lung_aca", "lung_n", "lung_scc"]
